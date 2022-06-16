@@ -1,6 +1,7 @@
 Please feel free to add your extension in alphabetical order:
 
 * [`django-structlog`](https://pypi.org/project/django-structlog/): Django and Celery structlog integration.
+* [`mflog`](https://pypi.org/project/mflog/): opinionated python (structured) logging library built on structlog.
 * [`multistructlog`](https://pypi.org/project/multistructlog/): `structlog` with multiple simultaneous logging backends.
 * [`pytest-structlog`](https://pypi.org/project/pytest-structlog/): make assertions about your log entries.
 * [`structlog-overtime`](https://pypi.org/project/structlog-overtime/): Utilities for structlog with the goal of enabling complex use cases without having to defer to standard library logging.
