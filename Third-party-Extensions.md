@@ -4,6 +4,7 @@ Please feel free to add your extension in alphabetical order:
 * [`mflog`](https://pypi.org/project/mflog/): opinionated python (structured) logging library built on structlog.
 * [`multistructlog`](https://pypi.org/project/multistructlog/): `structlog` with multiple simultaneous logging backends.
 * [`pytest-structlog`](https://pypi.org/project/pytest-structlog/): make assertions about your log entries.
+* [`structlog-extensions-nralbers`](https://pypi.org/project/structlog-extensions-nralbers/): Utility processors for converting Apache combined log output into elastic common schema.
 * [`structlog-overtime`](https://pypi.org/project/structlog-overtime/): Utilities for structlog with the goal of enabling complex use cases without having to defer to standard library logging.
 * [`structlog-pretty`](https://pypi.org/project/structlog-pretty/): Processors for prettier output like code-highlighters and pretty-printers.
 * [`structlog-round`](https://pypi.org/project/structlog-round/): Simple, light-weight `structlog` processor to round floats for prettier printing.
