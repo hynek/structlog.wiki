@@ -11,5 +11,6 @@ Please feel free to add your extension in alphabetical order:
 * [`structlog-round`](https://pypi.org/project/structlog-round/): Simple, light-weight `structlog` processor to round floats for prettier printing.
 * [`structlog-sentry-logger`](https://pypi.org/project/structlog-sentry-logger/): A multi-purpose, pre-configured, performance-optimized `structlog` logger with (optional) Sentry integration via `structlog-sentry`.
 * [`structlog-sentry`](https://pypi.org/project/structlog-sentry/): Sentry integration for `structlog`.
+* [`structlog-journald`](https://pypi.org/project/structlog-journald/): Processor to send logs to [journald](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html).
 
 Everything that extends, wraps, or makes using `structlog` easier qualifies here!
